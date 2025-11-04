@@ -1,0 +1,130 @@
+Reading parameters for simulation from input.txt.
+lx = 200
+ly = 100
+lz = 1
+theta = 120
+saveInterval = 10000
+timesteps = 1000000
+posx = 100
+posy = 30
+radius = 40
+dens1 = 1
+dens2 = 1
+datadir = ./data
+interfacewidth = 4
+surfacetension = 0.005
+postheight = 10
+nbPost = 10
+nbPostZ = 1
+postfraction = 0.2
+postfractionZ = 1.0
+tau1 = 1
+tau2 = 1
+bodyforcex = 0.0
+equilibriumtimesteps = 0
+
+[31;1mDEPRECATION WARNING - FIX IMMEDIATELY OR SCRIPT WILL BREAK! [0m: Using default BoundaryID ( 1 ) for a gradient. Please explicitly set BoundaryIDs for all gradients that check boundaries. 
+[31;1mDEPRECATION WARNING - FIX IMMEDIATELY OR SCRIPT WILL BREAK! [0m: Using default BoundaryID ( 1 ) for a gradient. Please explicitly set BoundaryIDs for all gradients that check boundaries. 
+SAVING HEADER 
+./data
+Saving at timestep 0.
+Saving at timestep 10000.
+Saving at timestep 20000.
+Saving at timestep 30000.
+Saving at timestep 40000.
+Saving at timestep 50000.
+Saving at timestep 60000.
+Saving at timestep 70000.
+Saving at timestep 80000.
+Saving at timestep 90000.
+Saving at timestep 100000.
+Saving at timestep 110000.
+Saving at timestep 120000.
+Saving at timestep 130000.
+Saving at timestep 140000.
+Saving at timestep 150000.
+Saving at timestep 160000.
+Saving at timestep 170000.
+Saving at timestep 180000.
+Saving at timestep 190000.
+Saving at timestep 200000.
+Saving at timestep 210000.
+Saving at timestep 220000.
+Saving at timestep 230000.
+Saving at timestep 240000.
+Saving at timestep 250000.
+Saving at timestep 260000.
+Saving at timestep 270000.
+Saving at timestep 280000.
+Saving at timestep 290000.
+Saving at timestep 300000.
+Saving at timestep 310000.
+Saving at timestep 320000.
+Saving at timestep 330000.
+Saving at timestep 340000.
+Saving at timestep 350000.
+Saving at timestep 360000.
+Saving at timestep 370000.
+Saving at timestep 380000.
+Saving at timestep 390000.
+Saving at timestep 400000.
+Saving at timestep 410000.
+Saving at timestep 420000.
+Saving at timestep 430000.
+Saving at timestep 440000.
+Saving at timestep 450000.
+Saving at timestep 460000.
+Saving at timestep 470000.
+Saving at timestep 480000.
+Saving at timestep 490000.
+Saving at timestep 500000.
+Saving at timestep 510000.
+Saving at timestep 520000.
+Saving at timestep 530000.
+Saving at timestep 540000.
+Saving at timestep 550000.
+Saving at timestep 560000.
+Saving at timestep 570000.
+Saving at timestep 580000.
+Saving at timestep 590000.
+Saving at timestep 600000.
+Saving at timestep 610000.
+Saving at timestep 620000.
+Saving at timestep 630000.
+Saving at timestep 640000.
+Saving at timestep 650000.
+Saving at timestep 660000.
+Saving at timestep 670000.
+Saving at timestep 680000.
+Saving at timestep 690000.
+Saving at timestep 700000.
+Saving at timestep 710000.
+Saving at timestep 720000.
+Saving at timestep 730000.
+Saving at timestep 740000.
+Saving at timestep 750000.
+Saving at timestep 760000.
+Saving at timestep 770000.
+Saving at timestep 780000.
+Saving at timestep 790000.
+Saving at timestep 800000.
+Saving at timestep 810000.
+Saving at timestep 820000.
+Saving at timestep 830000.
+Saving at timestep 840000.
+Saving at timestep 850000.
+Saving at timestep 860000.
+Saving at timestep 870000.
+Saving at timestep 880000.
+Saving at timestep 890000.
+Saving at timestep 900000.
+Saving at timestep 910000.
+Saving at timestep 920000.
+Saving at timestep 930000.
+Saving at timestep 940000.
+Saving at timestep 950000.
+Saving at timestep 960000.
+Saving at timestep 970000.
+Saving at timestep 980000.
+Saving at timestep 990000.
+Saving at timestep 1000000.

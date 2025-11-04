@@ -1,0 +1,9 @@
+The numerical experiments in this directory will correspond to the 2009 J. Coll interface Sci. paper, "Wetting transition and optimal design..."
+
+In this paper, the authors use PDMS which has \theta_E = 100 deg. 
+
+As for parameters, the pillar diameter was always fixed at 5 \mu m.
+
+In each test of the apparent CA, we have h/d \in [1, 5] and s/d \in (0, 10]. These will be the parameter ranges I use.
+
+Need to make sure that input file is modified to take the height and spacing between the posts, instead of number of posts and postfraction.

@@ -1,0 +1,40 @@
+====================================
+Running LBM simulation with OpenMP
+Allocated CPUs per task: 32
+OMP_NUM_THREADS: 32
+====================================
+Reading parameters for simulation from input.txt.
+lx = 200
+ly = 100
+lz = 1
+theta = 71.80
+saveInterval = 10000
+timesteps = 500000
+posx = 100
+posy = 30
+radius = 40
+dens1 = 1
+dens2 = 1
+datadir = ./data/
+interfacewidth = 4
+surfacetension = 0.005
+postheight = 10
+nbPost = 10
+nbPostZ = 1
+postfraction = 0.62
+postfractionZ = 1.0
+tau1 = 1
+tau2 = 1
+bodyforcex = 0.0
+equilibriumtimesteps = 0
+
+[31;1mDEPRECATION WARNING - FIX IMMEDIATELY OR SCRIPT WILL BREAK! [0m: Using default BoundaryID ( 1 ) for a gradient. Please explicitly set BoundaryIDs for all gradients that check boundaries. 
+[31;1mDEPRECATION WARNING - FIX IMMEDIATELY OR SCRIPT WILL BREAK! [0m: Using default BoundaryID ( 1 ) for a gradient. Please explicitly set BoundaryIDs for all gradients that check boundaries. 
+SAVING HEADER 
+./data/
+Saving at timestep 0.
+Saving at timestep 10000.
+Saving at timestep 20000.
+Saving at timestep 30000.
+Saving at timestep 40000.
+Saving at timestep 50000.

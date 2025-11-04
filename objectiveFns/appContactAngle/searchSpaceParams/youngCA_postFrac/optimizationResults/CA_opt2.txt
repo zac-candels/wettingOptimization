@@ -1,0 +1,933 @@
+[run_simulation] Submitted job 7582615 for theta=87.96, postfraction=0.27
+[run_simulation] Job 7582615 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 138.430143
+[Iter 1] Current fn. value: 138.4301 at (theta=87.96, postfraction=0.27)
+[Iter 1] Best objective so far: 138.4301 at (theta=87.96, postfraction=0.27)
+
+
+[run_simulation] Submitted job 7582616 for theta=93.45, postfraction=0.29
+[run_simulation] Job 7582616 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 138.979329
+[Iter 2] Current fn. value: 138.9793 at (theta=93.45, postfraction=0.29)
+[Iter 2] Best objective so far: 138.9793 at (theta=93.45, postfraction=0.29)
+
+
+[run_simulation] Submitted job 7582617 for theta=82.76, postfraction=0.28
+[run_simulation] Job 7582617 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 137.566429
+[Iter 3] Current fn. value: 137.5664 at (theta=82.76, postfraction=0.28)
+[Iter 3] Best objective so far: 138.9793 at (theta=93.45, postfraction=0.29)
+
+
+[run_simulation] Submitted job 7582618 for theta=45.43, postfraction=0.75
+[run_simulation] Job 7582618 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 111.316541
+[Iter 4] Current fn. value: 111.3165 at (theta=45.43, postfraction=0.75)
+[Iter 4] Best objective so far: 138.9793 at (theta=93.45, postfraction=0.29)
+
+
+[run_simulation] Submitted job 7582619 for theta=39.18, postfraction=0.50
+[run_simulation] Job 7582619 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 115.206202
+[Iter 5] Current fn. value: 115.2062 at (theta=39.18, postfraction=0.50)
+[Iter 5] Best objective so far: 138.9793 at (theta=93.45, postfraction=0.29)
+
+
+[run_simulation] Submitted job 7582620 for theta=77.16, postfraction=0.71
+[run_simulation] Job 7582620 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 113.825077
+[Iter 6] Current fn. value: 113.8251 at (theta=77.16, postfraction=0.71)
+[Iter 6] Best objective so far: 138.9793 at (theta=93.45, postfraction=0.29)
+
+
+[run_simulation] Submitted job 7582621 for theta=66.92, postfraction=0.37
+[run_simulation] Job 7582621 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 119.264248
+[Iter 7] Current fn. value: 119.2642 at (theta=66.92, postfraction=0.37)
+[Iter 7] Best objective so far: 138.9793 at (theta=93.45, postfraction=0.29)
+
+
+[run_simulation] Submitted job 7582622 for theta=51.07, postfraction=0.44
+[run_simulation] Job 7582622 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 117.429600
+[Iter 8] Current fn. value: 117.4296 at (theta=51.07, postfraction=0.44)
+[Iter 8] Best objective so far: 138.9793 at (theta=93.45, postfraction=0.29)
+
+
+[run_simulation] Submitted job 7582623 for theta=115.63, postfraction=0.72
+[run_simulation] Job 7582623 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 117.726685
+[Iter 9] Current fn. value: 117.7267 at (theta=115.63, postfraction=0.72)
+[Iter 9] Best objective so far: 138.9793 at (theta=93.45, postfraction=0.29)
+
+
+[run_simulation] Submitted job 7582624 for theta=103.23, postfraction=0.45
+[run_simulation] Job 7582624 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 137.659535
+[Iter 10] Current fn. value: 137.6595 at (theta=103.23, postfraction=0.45)
+[Iter 10] Best objective so far: 138.9793 at (theta=93.45, postfraction=0.29)
+
+
+[run_simulation] Submitted job 7582627 for theta=106.92, postfraction=0.35
+[run_simulation] Job 7582627 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 139.584216
+[Iter 11] Current fn. value: 139.5842 at (theta=106.92, postfraction=0.35)
+[Iter 11] Best objective so far: 139.5842 at (theta=106.92, postfraction=0.35)
+
+
+[run_simulation] Submitted job 7582629 for theta=99.40, postfraction=0.37
+[run_simulation] Job 7582629 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 137.968898
+[Iter 12] Current fn. value: 137.9689 at (theta=99.40, postfraction=0.37)
+[Iter 12] Best objective so far: 139.5842 at (theta=106.92, postfraction=0.35)
+
+
+[run_simulation] Submitted job 7582631 for theta=120.00, postfraction=0.42
+[run_simulation] Job 7582631 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 139.373130
+[Iter 13] Current fn. value: 139.3731 at (theta=120.00, postfraction=0.42)
+[Iter 13] Best objective so far: 139.5842 at (theta=106.92, postfraction=0.35)
+
+
+[run_simulation] Submitted job 7582632 for theta=120.00, postfraction=0.27
+[run_simulation] Job 7582632 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 141.601722
+[Iter 14] Current fn. value: 141.6017 at (theta=120.00, postfraction=0.27)
+[Iter 14] Best objective so far: 141.6017 at (theta=120.00, postfraction=0.27)
+
+
+[run_simulation] Submitted job 7582633 for theta=106.52, postfraction=0.20
+[run_simulation] Job 7582633 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 141.980969
+[Iter 15] Current fn. value: 141.9810 at (theta=106.52, postfraction=0.20)
+[Iter 15] Best objective so far: 141.9810 at (theta=106.52, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582634 for theta=93.63, postfraction=0.20
+[run_simulation] Job 7582634 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 140.570594
+[Iter 16] Current fn. value: 140.5706 at (theta=93.63, postfraction=0.20)
+[Iter 16] Best objective so far: 141.9810 at (theta=106.52, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582635 for theta=120.00, postfraction=0.20
+[run_simulation] Job 7582635 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 156.229096
+[Iter 17] Current fn. value: 156.2291 at (theta=120.00, postfraction=0.20)
+[Iter 17] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [112.11706537527259, 0.6730572937424033]
+  warnings.warn(
+[run_simulation] Submitted job 7582636 for theta=112.12, postfraction=0.67
+[run_simulation] Job 7582636 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 118.020867
+[Iter 18] Current fn. value: 118.0209 at (theta=112.12, postfraction=0.67)
+[Iter 18] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [103.24139172632506, 0.3874481790950627]
+  warnings.warn(
+[run_simulation] Submitted job 7582637 for theta=103.24, postfraction=0.39
+[run_simulation] Job 7582637 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 137.690540
+[Iter 19] Current fn. value: 137.6905 at (theta=103.24, postfraction=0.39)
+[Iter 19] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [89.15800426537211, 0.3064201354137408]
+  warnings.warn(
+[run_simulation] Submitted job 7582638 for theta=89.16, postfraction=0.31
+[run_simulation] Job 7582638 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 137.659535
+[Iter 20] Current fn. value: 137.6595 at (theta=89.16, postfraction=0.31)
+[Iter 20] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [50.20209896821196, 0.6643074764890569]
+  warnings.warn(
+[run_simulation] Submitted job 7582639 for theta=50.20, postfraction=0.66
+[run_simulation] Job 7582639 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 112.364049
+[Iter 21] Current fn. value: 112.3640 at (theta=50.20, postfraction=0.66)
+[Iter 21] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [59.35404610825236, 0.5785094667720146]
+  warnings.warn(
+[run_simulation] Submitted job 7582640 for theta=59.35, postfraction=0.58
+[run_simulation] Job 7582640 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 116.106248
+[Iter 22] Current fn. value: 116.1062 at (theta=59.35, postfraction=0.58)
+[Iter 22] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [51.70765011609923, 0.4890249309680223]
+  warnings.warn(
+[run_simulation] Submitted job 7582641 for theta=51.71, postfraction=0.49
+[run_simulation] Job 7582641 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 115.791928
+[Iter 23] Current fn. value: 115.7919 at (theta=51.71, postfraction=0.49)
+[Iter 23] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582642 for theta=30.00, postfraction=0.20
+[run_simulation] Job 7582642 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 102.788180
+[Iter 24] Current fn. value: 102.7882 at (theta=30.00, postfraction=0.20)
+[Iter 24] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [72.83157756395576, 0.4508048923147284]
+  warnings.warn(
+[run_simulation] Submitted job 7582643 for theta=72.83, postfraction=0.45
+[run_simulation] Job 7582643 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 119.028922
+[Iter 25] Current fn. value: 119.0289 at (theta=72.83, postfraction=0.45)
+[Iter 25] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [73.47745997399096, 0.6374680539296451]
+  warnings.warn(
+[run_simulation] Submitted job 7582644 for theta=73.48, postfraction=0.64
+[run_simulation] Job 7582644 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 115.313639
+[Iter 26] Current fn. value: 115.3136 at (theta=73.48, postfraction=0.64)
+[Iter 26] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [65.67908902545591, 0.47226939623992853]
+  warnings.warn(
+[run_simulation] Submitted job 7582645 for theta=65.68, postfraction=0.47
+[run_simulation] Job 7582645 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 117.479320
+[Iter 27] Current fn. value: 117.4793 at (theta=65.68, postfraction=0.47)
+[Iter 27] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [42.28973876521341, 0.29408025794008824]
+  warnings.warn(
+[run_simulation] Submitted job 7582646 for theta=42.29, postfraction=0.29
+[run_simulation] Job 7582646 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 100.643142
+[Iter 28] Current fn. value: 100.6431 at (theta=42.29, postfraction=0.29)
+[Iter 28] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [100.6317839024425, 0.5339442297595351]
+  warnings.warn(
+[run_simulation] Submitted job 7582647 for theta=100.63, postfraction=0.53
+[run_simulation] Job 7582647 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 118.981647
+[Iter 29] Current fn. value: 118.9816 at (theta=100.63, postfraction=0.53)
+[Iter 29] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [98.27679156830969, 0.4903055234241614]
+  warnings.warn(
+[run_simulation] Submitted job 7582648 for theta=98.28, postfraction=0.49
+[run_simulation] Job 7582648 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 119.729803
+[Iter 30] Current fn. value: 119.7298 at (theta=98.28, postfraction=0.49)
+[Iter 30] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [63.03411857321293, 0.2604719935112053]
+  warnings.warn(
+[run_simulation] Submitted job 7582649 for theta=63.03, postfraction=0.26
+[run_simulation] Job 7582649 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 135.834017
+[Iter 31] Current fn. value: 135.8340 at (theta=63.03, postfraction=0.26)
+[Iter 31] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [78.7104686815061, 0.43282217183676686]
+  warnings.warn(
+[run_simulation] Submitted job 7582650 for theta=78.71, postfraction=0.43
+[run_simulation] Job 7582650 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 119.311106
+[Iter 32] Current fn. value: 119.3111 at (theta=78.71, postfraction=0.43)
+[Iter 32] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [83.94770561314698, 0.6591306214400121]
+  warnings.warn(
+[run_simulation] Submitted job 7582651 for theta=83.95, postfraction=0.66
+[run_simulation] Job 7582651 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 115.206202
+[Iter 33] Current fn. value: 115.2062 at (theta=83.95, postfraction=0.66)
+[Iter 33] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [110.73879675740686, 0.6852204769079027]
+  warnings.warn(
+[run_simulation] Submitted job 7582652 for theta=110.74, postfraction=0.69
+[run_simulation] Job 7582652 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 117.528957
+[Iter 34] Current fn. value: 117.5290 at (theta=110.74, postfraction=0.69)
+[Iter 34] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [48.111208413637705, 0.38019114048065517]
+  warnings.warn(
+[run_simulation] Submitted job 7582653 for theta=48.11, postfraction=0.38
+[run_simulation] Job 7582653 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 117.279940
+[Iter 35] Current fn. value: 117.2799 at (theta=48.11, postfraction=0.38)
+[Iter 35] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [109.49335502153262, 0.7685115361531372]
+  warnings.warn(
+[run_simulation] Submitted job 7582654 for theta=109.49, postfraction=0.77
+[run_simulation] Job 7582654 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 115.633423
+[Iter 36] Current fn. value: 115.6334 at (theta=109.49, postfraction=0.77)
+[Iter 36] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [60.98791211493637, 0.6520399424775134]
+  warnings.warn(
+[run_simulation] Submitted job 7582655 for theta=60.99, postfraction=0.65
+[run_simulation] Job 7582655 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 114.219242
+[Iter 37] Current fn. value: 114.2192 at (theta=60.99, postfraction=0.65)
+[Iter 37] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [56.25151667007961, 0.5826227611576931]
+  warnings.warn(
+[run_simulation] Submitted job 7582656 for theta=56.25, postfraction=0.58
+[run_simulation] Job 7582656 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 115.259974
+[Iter 38] Current fn. value: 115.2600 at (theta=56.25, postfraction=0.58)
+[Iter 38] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [115.36506804045331, 0.4962687323058977]
+  warnings.warn(
+[run_simulation] Submitted job 7582657 for theta=115.37, postfraction=0.50
+[run_simulation] Job 7582657 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 137.783462
+[Iter 39] Current fn. value: 137.7835 at (theta=115.37, postfraction=0.50)
+[Iter 39] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [33.83326425963661, 0.35942444062700435]
+  warnings.warn(
+[run_simulation] Submitted job 7582658 for theta=33.83, postfraction=0.36
+[run_simulation] Job 7582658 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 98.110427
+[Iter 40] Current fn. value: 98.1104 at (theta=33.83, postfraction=0.36)
+[Iter 40] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [37.23315850476027, 0.6172118681469145]
+  warnings.warn(
+[run_simulation] Submitted job 7582659 for theta=37.23, postfraction=0.62
+[run_simulation] Job 7582659 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 111.999758
+[Iter 41] Current fn. value: 111.9998 at (theta=37.23, postfraction=0.62)
+[Iter 41] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [103.96463427472483, 0.5363227640599925]
+  warnings.warn(
+[run_simulation] Submitted job 7582660 for theta=103.96, postfraction=0.54
+[run_simulation] Job 7582660 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 119.170325
+[Iter 42] Current fn. value: 119.1703 at (theta=103.96, postfraction=0.54)
+[Iter 42] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [60.19667327710637, 0.325674971155688]
+  warnings.warn(
+[run_simulation] Submitted job 7582661 for theta=60.20, postfraction=0.33
+[run_simulation] Job 7582661 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 119.544382
+[Iter 43] Current fn. value: 119.5444 at (theta=60.20, postfraction=0.33)
+[Iter 43] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [96.66019508198144, 0.504128482495243]
+  warnings.warn(
+[run_simulation] Submitted job 7582680 for theta=96.66, postfraction=0.50
+[run_simulation] Job 7582680 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 119.544382
+[Iter 44] Current fn. value: 119.5444 at (theta=96.66, postfraction=0.50)
+[Iter 44] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582681 for theta=72.25, postfraction=0.20
+[run_simulation] Job 7582681 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 138.338159
+[Iter 45] Current fn. value: 138.3382 at (theta=72.25, postfraction=0.20)
+[Iter 45] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [51.31003931378335, 0.5776297859053416]
+  warnings.warn(
+[run_simulation] Submitted job 7582682 for theta=51.31, postfraction=0.58
+[run_simulation] Job 7582682 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 114.772103
+[Iter 46] Current fn. value: 114.7721 at (theta=51.31, postfraction=0.58)
+[Iter 46] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [109.01884617596941, 0.584787202537421]
+  warnings.warn(
+[run_simulation] Submitted job 7582683 for theta=109.02, postfraction=0.58
+[run_simulation] Job 7582683 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 118.886886
+[Iter 47] Current fn. value: 118.8869 at (theta=109.02, postfraction=0.58)
+[Iter 47] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [55.48701453083695, 0.6396765268080488]
+  warnings.warn(
+[run_simulation] Submitted job 7582685 for theta=55.49, postfraction=0.64
+[run_simulation] Job 7582685 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 113.017704
+[Iter 48] Current fn. value: 113.0177 at (theta=55.49, postfraction=0.64)
+[Iter 48] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [72.48758877558666, 0.6361242176281199]
+  warnings.warn(
+[run_simulation] Submitted job 7582686 for theta=72.49, postfraction=0.64
+[run_simulation] Job 7582686 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 115.152323
+[Iter 49] Current fn. value: 115.1523 at (theta=72.49, postfraction=0.64)
+[Iter 49] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [111.79994827585523, 0.3315805737970615]
+  warnings.warn(
+[run_simulation] Submitted job 7582687 for theta=111.80, postfraction=0.33
+[run_simulation] Job 7582687 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 140.183713
+[Iter 50] Current fn. value: 140.1837 at (theta=111.80, postfraction=0.33)
+[Iter 50] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [108.32099307289751, 0.781075378148923]
+  warnings.warn(
+[run_simulation] Submitted job 7582688 for theta=108.32, postfraction=0.78
+[run_simulation] Job 7582688 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 115.580385
+[Iter 51] Current fn. value: 115.5804 at (theta=108.32, postfraction=0.78)
+[Iter 51] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [30.892491680956397, 0.3641810266971331]
+  warnings.warn(
+[run_simulation] Submitted job 7582695 for theta=30.89, postfraction=0.36
+[run_simulation] Job 7582695 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 97.778728
+[Iter 52] Current fn. value: 97.7787 at (theta=30.89, postfraction=0.36)
+[Iter 52] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [54.68935409196189, 0.38604449119939754]
+  warnings.warn(
+[run_simulation] Submitted job 7582696 for theta=54.69, postfraction=0.39
+[run_simulation] Job 7582696 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 118.069621
+[Iter 53] Current fn. value: 118.0696 at (theta=54.69, postfraction=0.39)
+[Iter 53] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [106.97635129668119, 0.42556158500999686]
+  warnings.warn(
+[run_simulation] Submitted job 7582697 for theta=106.98, postfraction=0.43
+[run_simulation] Job 7582697 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 137.999752
+[Iter 54] Current fn. value: 137.9998 at (theta=106.98, postfraction=0.43)
+[Iter 54] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [71.7961598501524, 0.5903644784338316]
+  warnings.warn(
+[run_simulation] Submitted job 7582698 for theta=71.80, postfraction=0.59
+[run_simulation] Job 7582698 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 116.262095
+[Iter 55] Current fn. value: 116.2621 at (theta=71.80, postfraction=0.59)
+[Iter 55] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [71.81835523915262, 0.7367843521351662]
+  warnings.warn(
+[run_simulation] Submitted job 7582706 for theta=71.82, postfraction=0.74
+[run_simulation] Job 7582706 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 113.251082
+[Iter 56] Current fn. value: 113.2511 at (theta=71.82, postfraction=0.74)
+[Iter 56] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [74.99901486342486, 0.21458742723701688]
+  warnings.warn(
+[run_simulation] Submitted job 7582707 for theta=75.00, postfraction=0.21
+[run_simulation] Job 7582707 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 137.783462
+[Iter 57] Current fn. value: 137.7835 at (theta=75.00, postfraction=0.21)
+[Iter 57] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [60.280716030548206, 0.33632206532834497]
+  warnings.warn(
+[run_simulation] Submitted job 7582710 for theta=60.28, postfraction=0.34
+[run_simulation] Job 7582710 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 137.783462
+[Iter 58] Current fn. value: 137.7835 at (theta=60.28, postfraction=0.34)
+[Iter 58] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [44.54478869295773, 0.5612985170794456]
+  warnings.warn(
+[run_simulation] Submitted job 7582719 for theta=44.54, postfraction=0.56
+[run_simulation] Job 7582719 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 59] Current fn. value: 124.0278 at (theta=44.54, postfraction=0.56)
+[Iter 59] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [31.968814458426746, 0.7642361992120508]
+  warnings.warn(
+[run_simulation] Submitted job 7582720 for theta=31.97, postfraction=0.76
+[run_simulation] Job 7582720 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 60] Current fn. value: 124.0278 at (theta=31.97, postfraction=0.76)
+[Iter 60] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [106.14286669443271, 0.49331702574677794]
+  warnings.warn(
+[run_simulation] Submitted job 7582721 for theta=106.14, postfraction=0.49
+[run_simulation] Job 7582721 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 61] Current fn. value: 124.0278 at (theta=106.14, postfraction=0.49)
+[Iter 61] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [68.69854454228908, 0.6739232036013121]
+  warnings.warn(
+[run_simulation] Submitted job 7582723 for theta=68.70, postfraction=0.67
+[run_simulation] Job 7582723 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 62] Current fn. value: 124.0278 at (theta=68.70, postfraction=0.67)
+[Iter 62] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [106.68663950183948, 0.7155407826423665]
+  warnings.warn(
+[run_simulation] Submitted job 7582724 for theta=106.69, postfraction=0.72
+[run_simulation] Job 7582724 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 63] Current fn. value: 124.0278 at (theta=106.69, postfraction=0.72)
+[Iter 63] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [118.75690878688181, 0.7231060649647414]
+  warnings.warn(
+[run_simulation] Submitted job 7582725 for theta=118.76, postfraction=0.72
+[run_simulation] Job 7582725 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 64] Current fn. value: 124.0278 at (theta=118.76, postfraction=0.72)
+[Iter 64] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [38.12829747364433, 0.5333327105218575]
+  warnings.warn(
+[run_simulation] Submitted job 7582727 for theta=38.13, postfraction=0.53
+[run_simulation] Job 7582727 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 65] Current fn. value: 124.0278 at (theta=38.13, postfraction=0.53)
+[Iter 65] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [78.67164952678289, 0.6261172398165677]
+  warnings.warn(
+[run_simulation] Submitted job 7582728 for theta=78.67, postfraction=0.63
+[run_simulation] Job 7582728 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 66] Current fn. value: 124.0278 at (theta=78.67, postfraction=0.63)
+[Iter 66] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [57.972067889162076, 0.6287981822717669]
+  warnings.warn(
+[run_simulation] Submitted job 7582730 for theta=57.97, postfraction=0.63
+[run_simulation] Job 7582730 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 67] Current fn. value: 124.0278 at (theta=57.97, postfraction=0.63)
+[Iter 67] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [52.66238195962531, 0.5778299574691681]
+  warnings.warn(
+[run_simulation] Submitted job 7582731 for theta=52.66, postfraction=0.58
+[run_simulation] Job 7582731 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 68] Current fn. value: 124.0278 at (theta=52.66, postfraction=0.58)
+[Iter 68] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [45.304085101044635, 0.6267294623124453]
+  warnings.warn(
+[run_simulation] Submitted job 7582732 for theta=45.30, postfraction=0.63
+[run_simulation] Job 7582732 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 69] Current fn. value: 124.0278 at (theta=45.30, postfraction=0.63)
+[Iter 69] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [54.99666501163161, 0.6013041358234992]
+  warnings.warn(
+[run_simulation] Submitted job 7582733 for theta=55.00, postfraction=0.60
+[run_simulation] Job 7582733 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 70] Current fn. value: 124.0278 at (theta=55.00, postfraction=0.60)
+[Iter 70] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [101.46251637896421, 0.3512888278811468]
+  warnings.warn(
+[run_simulation] Submitted job 7582736 for theta=101.46, postfraction=0.35
+[run_simulation] Job 7582736 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 71] Current fn. value: 124.0278 at (theta=101.46, postfraction=0.35)
+[Iter 71] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [59.826039302129246, 0.34446148540802274]
+  warnings.warn(
+[run_simulation] Submitted job 7582737 for theta=59.83, postfraction=0.34
+[run_simulation] Job 7582737 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 72] Current fn. value: 124.0278 at (theta=59.83, postfraction=0.34)
+[Iter 72] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [106.42238645893721, 0.6014653035218941]
+  warnings.warn(
+[run_simulation] Submitted job 7582739 for theta=106.42, postfraction=0.60
+[run_simulation] Job 7582739 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 73] Current fn. value: 124.0278 at (theta=106.42, postfraction=0.60)
+[Iter 73] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [80.75004242308617, 0.6208697786582436]
+  warnings.warn(
+[run_simulation] Submitted job 7582741 for theta=80.75, postfraction=0.62
+[run_simulation] Job 7582741 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 74] Current fn. value: 124.0278 at (theta=80.75, postfraction=0.62)
+[Iter 74] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [34.72053062330929, 0.4632154017743703]
+  warnings.warn(
+[run_simulation] Submitted job 7582744 for theta=34.72, postfraction=0.46
+[run_simulation] Job 7582744 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 75] Current fn. value: 124.0278 at (theta=34.72, postfraction=0.46)
+[Iter 75] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [69.40226238532634, 0.6804451860047358]
+  warnings.warn(
+[run_simulation] Submitted job 7582745 for theta=69.40, postfraction=0.68
+[run_simulation] Job 7582745 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 76] Current fn. value: 124.0278 at (theta=69.40, postfraction=0.68)
+[Iter 76] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [36.88241175344315, 0.7766837676437914]
+  warnings.warn(
+[run_simulation] Submitted job 7582746 for theta=36.88, postfraction=0.78
+[run_simulation] Job 7582746 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 77] Current fn. value: 124.0278 at (theta=36.88, postfraction=0.78)
+[Iter 77] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [80.51980628540923, 0.2888335814417217]
+  warnings.warn(
+[run_simulation] Submitted job 7582752 for theta=80.52, postfraction=0.29
+[run_simulation] Job 7582752 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 78] Current fn. value: 124.0278 at (theta=80.52, postfraction=0.29)
+[Iter 78] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [36.56023599715054, 0.30957685661964573]
+  warnings.warn(
+[run_simulation] Submitted job 7582753 for theta=36.56, postfraction=0.31
+[run_simulation] Job 7582753 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 79] Current fn. value: 124.0278 at (theta=36.56, postfraction=0.31)
+[Iter 79] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [98.64643527422307, 0.46157420479781347]
+  warnings.warn(
+[run_simulation] Submitted job 7582759 for theta=98.65, postfraction=0.46
+[run_simulation] Job 7582759 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 80] Current fn. value: 124.0278 at (theta=98.65, postfraction=0.46)
+[Iter 80] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [115.23694699452939, 0.6003155946254384]
+  warnings.warn(
+[run_simulation] Submitted job 7582760 for theta=115.24, postfraction=0.60
+[run_simulation] Job 7582760 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 81] Current fn. value: 124.0278 at (theta=115.24, postfraction=0.60)
+[Iter 81] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [69.30370810418148, 0.6184220703265708]
+  warnings.warn(
+[run_simulation] Submitted job 7582761 for theta=69.30, postfraction=0.62
+[run_simulation] Job 7582761 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 82] Current fn. value: 124.0278 at (theta=69.30, postfraction=0.62)
+[Iter 82] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [118.32093999917129, 0.23694107216488736]
+  warnings.warn(
+[run_simulation] Submitted job 7582762 for theta=118.32, postfraction=0.24
+[run_simulation] Job 7582762 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 83] Current fn. value: 124.0278 at (theta=118.32, postfraction=0.24)
+[Iter 83] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+/work/sc139/sc139/s2767572/BayesOpt-env/lib/python3.9/site-packages/skopt/optimizer/optimizer.py:517: UserWarning: The objective has been evaluated at point [120.0, 0.2] before, using random point [117.86287462995725, 0.2691152069082909]
+  warnings.warn(
+[run_simulation] Submitted job 7582763 for theta=117.86, postfraction=0.27
+[run_simulation] Job 7582763 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 84] Current fn. value: 124.0278 at (theta=117.86, postfraction=0.27)
+[Iter 84] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582764 for theta=119.17, postfraction=0.20
+[run_simulation] Job 7582764 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 85] Current fn. value: 124.0278 at (theta=119.17, postfraction=0.20)
+[Iter 85] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582765 for theta=92.32, postfraction=0.20
+[run_simulation] Job 7582765 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 86] Current fn. value: 124.0278 at (theta=92.32, postfraction=0.20)
+[Iter 86] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582766 for theta=119.59, postfraction=0.20
+[run_simulation] Job 7582766 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 87] Current fn. value: 124.0278 at (theta=119.59, postfraction=0.20)
+[Iter 87] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582767 for theta=120.00, postfraction=0.38
+[run_simulation] Job 7582767 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 88] Current fn. value: 124.0278 at (theta=120.00, postfraction=0.38)
+[Iter 88] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582768 for theta=91.69, postfraction=0.20
+[run_simulation] Job 7582768 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 89] Current fn. value: 124.0278 at (theta=91.69, postfraction=0.20)
+[Iter 89] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582769 for theta=69.99, postfraction=0.20
+[run_simulation] Job 7582769 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 90] Current fn. value: 124.0278 at (theta=69.99, postfraction=0.20)
+[Iter 90] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582770 for theta=119.55, postfraction=0.20
+[run_simulation] Job 7582770 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 91] Current fn. value: 124.0278 at (theta=119.55, postfraction=0.20)
+[Iter 91] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582771 for theta=119.96, postfraction=0.41
+[run_simulation] Job 7582771 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 92] Current fn. value: 124.0278 at (theta=119.96, postfraction=0.41)
+[Iter 92] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582772 for theta=30.51, postfraction=0.80
+[run_simulation] Job 7582772 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 93] Current fn. value: 124.0278 at (theta=30.51, postfraction=0.80)
+[Iter 93] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582773 for theta=101.75, postfraction=0.20
+[run_simulation] Job 7582773 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 94] Current fn. value: 124.0278 at (theta=101.75, postfraction=0.20)
+[Iter 94] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582774 for theta=65.99, postfraction=0.20
+[run_simulation] Job 7582774 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 95] Current fn. value: 124.0278 at (theta=65.99, postfraction=0.20)
+[Iter 95] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582775 for theta=119.93, postfraction=0.80
+[run_simulation] Job 7582775 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 96] Current fn. value: 124.0278 at (theta=119.93, postfraction=0.80)
+[Iter 96] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582776 for theta=30.06, postfraction=0.79
+[run_simulation] Job 7582776 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 97] Current fn. value: 124.0278 at (theta=30.06, postfraction=0.79)
+[Iter 97] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582777 for theta=119.96, postfraction=0.35
+[run_simulation] Job 7582777 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 98] Current fn. value: 124.0278 at (theta=119.96, postfraction=0.35)
+[Iter 98] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582778 for theta=99.73, postfraction=0.20
+[run_simulation] Job 7582778 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 99] Current fn. value: 124.0278 at (theta=99.73, postfraction=0.20)
+[Iter 99] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+[run_simulation] Submitted job 7582779 for theta=85.99, postfraction=0.80
+[run_simulation] Job 7582779 finished. Running analysis...
+Number of lines in cmeasure_CA is 1
+[run_simulation] Parsed angle = 124.027841
+[Iter 100] Current fn. value: 124.0278 at (theta=85.99, postfraction=0.80)
+[Iter 100] Best objective so far: 156.2291 at (theta=120.00, postfraction=0.20)
+
+
+== skopt best ==
+theta=1.20e+02, postfraction=2.00e-01
+Max value=156.229096

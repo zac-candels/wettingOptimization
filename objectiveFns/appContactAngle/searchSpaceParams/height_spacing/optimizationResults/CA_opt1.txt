@@ -1,0 +1,97 @@
+[run_simulation] Submitted job 7583837 for height=21.00, spacing=13.00
+[run_simulation] Job 7583837 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 138.061414
+[Iter 1] Current fn. value: 138.0614 at (height=21.00, spacing=13.00)
+[Iter 1] Best objective so far: 138.0614 at (height=21.00, spacing=13.00)
+
+
+[run_simulation] Submitted job 7583838 for height=21.00, spacing=32.00
+[run_simulation] Job 7583838 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 146.639162
+[Iter 2] Current fn. value: 146.6392 at (height=21.00, spacing=32.00)
+[Iter 2] Best objective so far: 146.6392 at (height=21.00, spacing=32.00)
+
+
+[run_simulation] Submitted job 7583858 for height=14.00, spacing=9.00
+[run_simulation] Job 7583858 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 126.720639
+[Iter 3] Current fn. value: 126.7206 at (height=14.00, spacing=9.00)
+[Iter 3] Best objective so far: 146.6392 at (height=21.00, spacing=32.00)
+
+
+[run_simulation] Submitted job 7583859 for height=14.00, spacing=20.00
+[run_simulation] Job 7583859 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 141.455328
+[Iter 4] Current fn. value: 141.4553 at (height=14.00, spacing=20.00)
+[Iter 4] Best objective so far: 146.6392 at (height=21.00, spacing=32.00)
+
+
+[run_simulation] Submitted job 7583871 for height=8.00, spacing=34.00
+[run_simulation] Job 7583871 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 146.748874
+[Iter 5] Current fn. value: 146.7489 at (height=8.00, spacing=34.00)
+[Iter 5] Best objective so far: 146.7489 at (height=8.00, spacing=34.00)
+
+
+[run_simulation] Submitted job 7583904 for height=6.00, spacing=37.00
+[run_simulation] Job 7583904 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 139.161374
+[Iter 6] Current fn. value: 139.1614 at (height=6.00, spacing=37.00)
+[Iter 6] Best objective so far: 146.7489 at (height=8.00, spacing=34.00)
+
+
+[run_simulation] Submitted job 7583909 for height=24.00, spacing=5.00
+[run_simulation] Job 7583909 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 127.518322
+[Iter 7] Current fn. value: 127.5183 at (height=24.00, spacing=5.00)
+[Iter 7] Best objective so far: 146.7489 at (height=8.00, spacing=34.00)
+
+
+[run_simulation] Submitted job 7583915 for height=25.00, spacing=33.00
+[run_simulation] Job 7583915 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 146.639162
+[Iter 8] Current fn. value: 146.6392 at (height=25.00, spacing=33.00)
+[Iter 8] Best objective so far: 146.7489 at (height=8.00, spacing=34.00)
+
+
+[run_simulation] Submitted job 7583925 for height=17.00, spacing=5.00
+[run_simulation] Job 7583925 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 127.405259
+[Iter 9] Current fn. value: 127.4053 at (height=17.00, spacing=5.00)
+[Iter 9] Best objective so far: 146.7489 at (height=8.00, spacing=34.00)
+
+
+[run_simulation] Submitted job 7583942 for height=5.00, spacing=29.00
+[run_simulation] Job 7583942 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 147.377075
+[Iter 10] Current fn. value: 147.3771 at (height=5.00, spacing=29.00)
+[Iter 10] Best objective so far: 147.3771 at (height=5.00, spacing=29.00)
+
+
+[run_simulation] Submitted job 7583943 for height=5.00, spacing=26.00
+[run_simulation] Job 7583943 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 129.071932
+[Iter 11] Current fn. value: 129.0719 at (height=5.00, spacing=26.00)
+[Iter 11] Best objective so far: 147.3771 at (height=5.00, spacing=29.00)
+
+
+[run_simulation] Submitted job 7583944 for height=5.00, spacing=30.00
+[run_simulation] Job 7583944 finished. Running analysis...
+Number of lines in cmeasure_CA is 51
+[run_simulation] Parsed angle = 147.377075
+[Iter 12] Current fn. value: 147.3771 at (height=5.00, spacing=30.00)
+[Iter 12] Best objective so far: 147.3771 at (height=5.00, spacing=29.00)
+
+
+[run_simulation] Submitted job 7583945 for height=25.00, spacing=17.00

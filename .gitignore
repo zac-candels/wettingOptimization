@@ -1,0 +1,9 @@
+*.out
+*.mat
+**/*.png
+**/*.PNG
+**/figures*
+**/out*
+**/data*
+.vscode
+tags
